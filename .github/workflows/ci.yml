@@ -21,7 +21,7 @@ on:
 
 jobs:
   default:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -35,7 +35,7 @@ jobs:
         run: echo ${{ steps.qemu.outputs.platforms }}
 
   main:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       fail-fast: false
       matrix:
@@ -61,7 +61,7 @@ jobs:
         run: echo ${{ steps.qemu.outputs.platforms }}
 
   error:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
@@ -85,7 +85,7 @@ jobs:
           fi
 
   cache-image:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       fail-fast: false
       matrix:
@@ -108,7 +108,7 @@ jobs:
         run: echo ${{ steps.qemu.outputs.platforms }}
 
   version:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       fail-fast: false
       matrix:
@@ -127,7 +127,7 @@ jobs:
           image: ${{ matrix.image }}
 
   reset:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       -
         name: Checkout
